@@ -5,16 +5,28 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+
+
 /* Encabezado y logo*/
 #header{
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    max-width: 100%;
-    margin: auto;
-    
+    width: 100%; /* ✅ cambia max-width por width */
+    margin: 0;   /* elimina margin:auto */
     padding: 10px;
+    
+}
+
+.container{
+    display: flex;
+    flex-direction:column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; /* ✅ asegúrate de que ocupe todo el ancho */
+    padding: 10px 20px;
+    margin: 0; /* elimina márgenes */
 }
 
 .logo-container{
@@ -23,6 +35,9 @@
     justify-content: center;
     padding: 10px 0;
     flex-direction: column;
+}
+.logo-container h3{
+    padding: 10px 0;
 }
 
 .logo-img{
@@ -58,64 +73,101 @@
 }
 #title h1{
     text-align: center;
+    padding: 10px 0;
 }
 #title p{
     text-align: center;
 }
+.container-main{
+    margin: 30px auto;
+}
 
+
+/*parte de los proyectos */
 .projects{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     text-align: center;
-    border: 1px solid #000;
-    margin-top: 20px;
+    margin:  20px ;
+    margin: auto;
+    
 }
 .projects h3{
-    text-align: center;
-    border-bottom: 1px solid #000;
+
     padding: 10px 0;
 }
 
-.projects p{
-    text-align: center;
-    padding: 10px 0;
-    border-bottom: 1px solid #000;
-    background: #c6c5c5c9;
-}
-.projects p:nth-last-child{
-    border: none;
+.projects ul{
+    padding: 10px 20px;
+    list-style: none;
 }
 
+.projects ul li{
+    padding: 5px 0;
+    text-align: start;
+
+}
+.projects ul li img{
+    width: 20px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+
+/*Parte de la experiencia de trabajo */
 .work_Experience{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    border: 1px solid #000;
+    align-items: center;
+    text-align: center;
+    margin: 20px ;
+    border-radius: 20px;
+   
     
 }
 .work_Experience h3{
     text-align: center;
-    border-bottom: 1px solid #000;
     padding: 10px 0;
 }
 
 .work-item{
+    justify-content: space-between;
     text-align:start;
     padding: 10px 10px 10px ;
-    border-bottom: 1px solid #000;
-    background: #c6c5c5c9;
+    margin: 20px 60px;
+    max-width: 350px;
+    
 }
 
 .work-item p{
-    padding: 10px 0;
+    padding: 10px 15px;
+    
 }
 
+.work-item h5{
+    padding: 0 15px;
+    font-size: 15px;
+}
+
+.work-item a{
+    padding: 0 15px;
+    font-size: 15px;
+    text-decoration: none;
+    color: blue;
+}
+
+/*parte de la educacion */
 
 .education{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
+    padding: 10px 30px;
+    margin: auto;
 }
 
 .education h3{
@@ -123,6 +175,11 @@
 }
 .education p{
     padding: 5px 15px;
+    margin: auto;
+}
+.strong{
+    font-weight: bold;
+    margin-top: 10px;
 }
 
 .education ul{
@@ -130,8 +187,186 @@
 }
 
 .education  li{
-    padding: 10px 0px;
-    list-style:disc ;
+    padding: 0 ;
+    margin: 5px;
+    
+}
+
+/*parte de las reseñas */
+
+.Reviews{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 10px;
+    margin: 40px auto;
+    
+}
+.Reviews h3{
+    text-align: center;
+    padding-bottom: 10px;
+    margin: 10px 0 15px;
+}
+
+.teachers{
+    border: 1px solid #000;
+    border-radius: 20px;
+    margin: auto;
+    padding: 10px 10px;
+    max-width: 250px;
+}
+
+.teachers:nth-child(2),
+.teachers:nth-child(3) {
+    display: none;
+}
+
+.teachers p{
+    padding: 5px 15px;
+}
+
+.teachers .gray{
+    color: gray;
+    
+    font-style: italic;
+}
+footer{
+    text-align: center;
+    padding: 10px 0;
+    margin: 20px 0;
+}
+
+@media (min-width: 750px) {
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+}
+
+.logo-container{
+    display: flex;
+    flex-direction: row;
+    padding: 0 ;
+}
+
+.logo-container h3{
+    padding: 0 10px 0 20px;
+
+}
+#nav-bar{
+    justify-content: space-between;
+    position: relative;
+    left: 40px ;
+    
+}
+#title{
+    margin: 70px auto;
+}
+#title h1{
+    font-size: 2.5rem;
+    padding: 20px 0; 
+}
+
+main{
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.projects{
+    min-width: 200px;
+   
+}
+.projects h3{
+    text-align: center;
+    padding: 10px 20px;
+    border: none;
+}
+.projects p{
+    padding: 10px 20px;
+    border: none;
+    
+}
+.work_Experience{
+    border: none;
+    min-width: 200px;
+    margin: auto;
+}
+.work-item{
+    background-color: transparent;
+    border: none;
+    margin: 20px 50px;
 }
 
 
+.education{
+    margin: 50px auto;
+    padding: 20px ;
+    
+}
+/*parte de las reseñas */
+
+
+    .container-teachers {
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        gap: 10px;
+        flex-wrap: wrap; /* ✅ evita que se salgan del área visible */
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .teachers {
+        display: block;
+        flex: 1 1 250px; /* ✅ todos se ajustan proporcionalmente */
+        border: 2px solid #000;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 10px;
+        box-sizing: border-box;
+    }
+
+    .teachers:nth-child(2),
+    .teachers:nth-child(3) {
+        display: block;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    #header{
+        width: 100%;
+    }
+
+    .container{
+        max-width: 1024px;
+    }
+
+    .container-main{
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        border: none;
+    }
+
+    .projects{
+        border: 1px solid #000;
+        border-radius: 10px;
+        padding: 20px;
+
+        background: #81808093;
+    }
+
+    .work_Experience{
+        margin: auto;
+    }
+
+    .education{
+        margin: auto;
+    }
+
+}
