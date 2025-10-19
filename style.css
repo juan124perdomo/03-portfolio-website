@@ -277,7 +277,6 @@ main{
 
 .projects{
     min-width: 200px;
-   
 }
 .projects h3{
     text-align: center;
@@ -306,6 +305,14 @@ main{
     padding: 20px ;
     
 }
+.education h3{
+    text-align: center;
+    margin: 10px;
+}
+.education .strong{
+    margin: 20px 0 10px;
+}
+
 /*parte de las reseñas */
 
 
@@ -346,27 +353,22 @@ main{
         max-width: 1024px;
     }
 
-    .container-main{
-        width: 100%;
-        margin: 0;
-        padding: 10px;
-        border: none;
-    }
-
     .projects{
-        border: 1px solid #000;
-        border-radius: 10px;
-        padding: 20px;
-
-        background: #81808093;
+        min-width: 400px;
     }
+
+
+    
 
     .work_Experience{
         margin: auto;
     }
+    .work-item{
+        margin: 5px 80px;
+    }
 
     .education{
-        margin: auto;
+        margin: 80px auto;
     }
 
 }
